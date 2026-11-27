@@ -34,7 +34,6 @@ Age is determined by the age of the child on January 1, 2026.
 | Pony | 13 & 14 |(Tentative)|
 
 **We need Team Moms, Coaches & Assistant Coaches!!!**
-j
 * Teams will be formed if we have a minimum of 2 coaches and 10 players.
 * We have commitment from coaches for the Mustang and Pony team.
 * Coaches’ child or children are given priority for placement and Fees will be waived/discounted.
